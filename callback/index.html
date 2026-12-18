@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>BuddyBot Tesla OAuth Callback</title></head>
+<body>
+<h1>Tesla OAuth Callback</h1>
+<pre id="out"></pre>
+<script>
+const p = new URLSearchParams(window.location.search);
+document.getElementById('out').textContent = JSON.stringify({
+  code: p.get('code'),
+  state: p.get('state'),
+  error: p.get('error'),
+  error_description: p.get('error_description')
+}, null, 2);
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
